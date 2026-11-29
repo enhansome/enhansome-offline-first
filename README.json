@@ -201,7 +201,7 @@
             "open_issues": 56,
             "owner": "GoogleChromeLabs",
             "repo": "sw-toolbox",
-            "stars": 3575,
+            "stars": 3576,
             "topics": [
               "caching",
               "javascript",
@@ -369,11 +369,11 @@
             "id": 75425073,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T10:29:52Z",
+            "last_commit": "2026-11-29T05:10:04Z",
             "open_issues": 24,
             "owner": "pubkey",
             "repo": "rxdb",
-            "stars": 23447,
+            "stars": 23448,
             "topics": [
               "angular",
               "browser-database",
@@ -404,7 +404,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:47:33.752Z",
+    "last_updated": "2026-11-29T10:53:47.712Z",
     "original_repository_info": {
       "archived": false,
       "description": ":electric_plug: Everything you need to know to create offline-first web apps.",
